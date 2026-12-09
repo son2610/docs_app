@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Data Deletion — Automation_app</title>
+<style>
+  :root{
+    --ink:#1a2332; --paper:#fbfaf7; --accent:#0b5cad; --muted:#5b6472;
+    --rule:#e3e0d8; --badge-bg:#eaf3fc; --badge-ink:#0b5cad;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{background:var(--paper);color:var(--ink);font:16px/1.7 "Source Serif 4",Georgia,serif;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:760px;margin:0 auto;padding:0 24px 80px}
+  header.top{max-width:760px;margin:0 auto;padding:28px 24px 0;display:flex;justify-content:space-between;align-items:center}
+  .brand{font:600 15px/1 "Inter",system-ui,sans-serif;letter-spacing:.02em;color:var(--ink);text-decoration:none}
+  nav{display:flex;gap:18px;font:500 13px/1 "Inter",system-ui,sans-serif}
+  nav a{color:var(--muted);text-decoration:none}
+  nav a:hover{color:var(--accent)}
+  nav a[aria-current]{color:var(--accent)}
+  .head{padding:56px 0 32px;border-bottom:1px solid var(--rule)}
+  .badge{display:inline-flex;align-items:center;gap:7px;background:var(--badge-bg);color:var(--badge-ink);
+    font:600 12px/1 "Inter",system-ui,sans-serif;letter-spacing:.04em;text-transform:uppercase;
+    padding:7px 12px;border-radius:99px;margin-bottom:20px}
+  .badge::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--badge-ink)}
+  h1{font:600 clamp(30px,5vw,42px)/1.15 "Inter",system-ui,sans-serif;letter-spacing:-.02em}
+  .meta{margin-top:14px;font:400 14px/1.6 "Inter",system-ui,sans-serif;color:var(--muted)}
+  h2{font:600 22px/1.3 "Inter",system-ui,sans-serif;letter-spacing:-.01em;margin:44px 0 12px;
+    padding-top:24px;border-top:1px solid var(--rule)}
+  h2 .no{color:var(--accent);font-variant-numeric:tabular-nums;margin-right:10px}
+  p{margin:0 0 14px}
+  ol,ul{margin:0 0 14px 22px}
+  li{margin-bottom:8px}
+  a{color:var(--accent)}
+  .step{font:600 13px/1 "Inter",system-ui,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--accent)}
+  .callout{border-left:3px solid var(--accent);background:#f4f8fd;padding:14px 18px;border-radius:0 8px 8px 0;margin:18px 0;font-size:15px}
+  .placeholder{background:#fdf3d7;border:1px dashed #d8a71c;padding:1px 6px;border-radius:4px;font:500 14px "Inter",system-ui,sans-serif}
+  footer{margin-top:64px;padding-top:24px;border-top:1px solid var(--rule);font:400 13px/1.6 "Inter",system-ui,sans-serif;color:var(--muted)}
+  @media(max-width:560px){nav{gap:12px}}
+</style>
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="/">Automation_app</a>
+  <nav>
+    <a href="privacy-policy.html">Privacy</a>
+    <a href="terms-of-service.html">Terms</a>
+    <a href="data-deletion.html" aria-current="page">Data Deletion</a>
+  </nav>
+</header>
+
+<main class="wrap">
+  <div class="head">
+    <span class="badge">Read-only &middot; No publishing</span>
+    <h1>Data Deletion Instructions</h1>
+    <p class="meta">How to delete your data from Automation_app &middot; Effective December 9, 2026</p>
+  </div>
+
+  <p>Automation_app stores very little personal data — only what is needed to run read-only searches: your Threads user ID and username, your access token, and your search history. You can delete all of it at any time using any of the three methods below.</p>
+
+  <h2><span class="no">01</span>Disconnect the app in Threads (fastest)</h2>
+  <p class="step">Step by step</p>
+  <ol>
+    <li>Open the Threads app or <a href="https://www.threads.com">threads.com</a> and sign in.</li>
+    <li>Go to <strong>Settings &rarr; Website permissions</strong>.</li>
+    <li>Select <strong>Automation_app</strong> and choose <strong>Remove</strong>.</li>
+  </ol>
+  <p>This immediately revokes my access token, so I can no longer make any API call on your behalf. I then delete your stored token and account data <span class="placeholder">[retention period, e.g. "within 30 days"]</span>.</p>
+
+  <h2><span class="no">02</span>Request deletion by email</h2>
+  <p>Send an email to <a href="/cdn-cgi/l/email-protection#35465a5b455d5458754147545b46535a47581b565a581b435b"><span class="__cf_email__" data-cfemail="186b777668707975586c6a79766b7e776a75367b7775366e76">[email&#160;protected]</span></a> with the subject line <strong>"Data deletion request"</strong>. Please include the Threads username you connected. I will:</p>
+  <ul>
+    <li>Confirm receipt within <span class="placeholder">[e.g. 3 business days]</span>;</li>
+    <li>Delete your access token, account identifiers, and search history;</li>
+    <li>Confirm back to you in writing once deletion is complete.</li>
+  </ul>
+
+  <h2><span class="no">03</span>Delete from within the app</h2>
+  <p>You can also delete your data directly inside the Service:</p>
+  <ol>
+    <li>Sign in to Automation_app.</li>
+    <li>Open <strong><span class="placeholder">[Settings / Account]</span></strong>.</li>
+    <li>Choose <strong>Delete my data and disconnect</strong>, then confirm.</li>
+  </ol>
+  <p>Doing this also revokes the app's access in your Threads settings.</p>
+
+  <div class="callout"><strong>What gets deleted:</strong> your Threads user ID and username, your access token, and your search history.<br>
+  <strong>What I never had:</strong> your Threads password, your private messages, and — because the app is read-only — any content published through me. I do not permanently store copies of public posts returned by searches.</div>
+
+  <h2><span class="no">04</span>Questions</h2>
+  <p>If anything about the deletion process is unclear, contact me at <a href="/cdn-cgi/l/email-protection#6a1905041a020b072a1e180b04190c05180744090507441c04"><span class="__cf_email__" data-cfemail="8af9e5e4fae2ebe7cafef8ebe4f9ece5f8e7a4e9e5e7a4fce4">[email&#160;protected]</span></a>.</p>
+
+  <footer>
+    Automation_app &middot; Data Deletion Instructions &middot; Effective December 9, 2026 &middot;
+    <a href="privacy-policy.html">Privacy Policy</a> &middot; <a href="terms-of-service.html">Terms of Service</a>
+  </footer>
+</main>
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"4edd5f8ec12a48cfa682ab8261b80a79","spa":2}' crossorigin="anonymous"></script>
+</body>
+</html>
